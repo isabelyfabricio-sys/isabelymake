@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IsabelyMake - Seu Guia de Maquiagem</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.7.0/p5.min.js"></script>
+</head>
+<body>
+    <!-- HEADER COM LOGO E MENU -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>💄 IsabelyMake</h1>
+            </div>
+            <nav class="navbar">
+                <button class="menu-toggle" id="menuToggle">☰</button>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#inicio" class="nav-link" data-section="inicio">Início</a></li>
+                    <li><a href="#sobre" class="nav-link" data-section="sobre">Sobre</a></li>
+                    <li><a href="#tipos" class="nav-link" data-section="tipos">Tipos de Maquiagem</a></li>
+                    <li><a href="#dicas" class="nav-link" data-section="dicas">Dicas</a></li>
+                    <li><a href="#galeria" class="nav-link" data-section="galeria">Galeria</a></li>
+                    <li><a href="#contato" class="nav-link" data-section="contato">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+        <!-- SEÇÃO INICIO -->
+        <section id="inicio" class="section inicio-section active">
+            <div class="container">
+                <div class="hero">
+                    <h2>Bem-vinda ao IsabelyMake</h2>
+                    <p>Descubra o mundo da maquiagem e realce sua beleza natural</p>
+                    <div id="p5-container" class="p5-container"></div>
+                    <button class="cta-button" onclick="scrollToSection('sobre')">Explorar Mais</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO SOBRE -->
+        <section id="sobre" class="section sobre-section">
+            <div class="container">
+                <h2>Sobre IsabelyMake</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>IsabelyMake é uma plataforma dedicada a ensinar técnicas de maquiagem para todos os tipos de pele e ocasiões. Nossa missão é democratizar o conhecimento sobre beleza e autoestima.</p>
+                        <p>Com conteúdo atualizado e dicas de profissionais, ajudamos você a descobrir o melhor estilo para sua personalidade.</p>
+                    </div>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <h3>100+</h3>
+                            <p>Tutoriais</p>
+                        </div>
+                        <div class="stat">
+                            <h3>50+</h3>
+                            <p>Produtos Recomendados</p>
+                        </div>
+                        <div class="stat">
+                            <h3>1000+</h3>
+                            <p>Membros Ativos</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO TIPOS DE MAQUIAGEM -->
+        <section id="tipos" class="section tipos-section">
+            <div class="container">
+                <h2>Tipos de Maquiagem</h2>
+                <div class="tipos-grid">
+                    <div class="tipo-card">
+                        <div class="tipo-icon">✨</div>
+                        <h3>Maquiagem Natural</h3>
+                        <p>Realça seus traços mantendo um look discreto e elegante para o dia a dia.</p>
+                    </div>
+                    <div class="tipo-card">
+                        <div class="tipo-icon">💃</div>
+                        <h3>Maquiagem Artística</h3>
+                        <p>Criação de looks ousados e criativos para festas e eventos especiais.</p>
+                    </div>
+                    <div class="tipo-card">
+                        <div class="tipo-icon">👰</div>
+                        <h3>Maquiagem Nupcial</h3>
+                        <p>Looks especiais para o grande dia, durável e sofisticado.</p>
+                    </div>
+                    <div class="tipo-card">
+                        <div class="tipo-icon">🎭</div>
+                        <h3>Maquiagem Caracterização</h3>
+                        <p>Transforme-se para festas temáticas, fantasias e eventos.</p>
+                    </div>
+                    <div class="tipo-card">
+                        <div class="tipo-icon">🎬</div>
+                        <h3>Maquiagem Profissional</h3>
+                        <p>Técnicas profissionais para TV, fotografia e produção.</p>
+                    </div>
+                    <div class="tipo-card">
+                        <div class="tipo-icon">💄</div>
+                        <h3>Maquiagem Inclusiva</h3>
+                        <p>Adaptada para todos os tons de pele e características faciais.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO DICAS -->
+        <section id="dicas" class="section dicas-section">
+            <div class="container">
+                <h2>Dicas Essenciais</h2>
+                <div class="dicas-list">
+                    <div class="dica-item">
+                        <h3>01. Preparação da Pele</h3>
+                        <p>Sempre comece com a pele limpa e hidratada. Use um primer para melhor aderência da maquiagem.</p>
+                    </div>
+                    <div class="dica-item">
+                        <h3>02. Escolha o Tom Correto</h3>
+                        <p>Selecione bases e corretivos que combinem perfeitamente com seu tom de pele.</p>
+                    </div>
+                    <div class="dica-item">
+                        <h3>03. Aplicação Uniforme</h3>
+                        <p>Use pincéis e esponjas apropriados para uma aplicação suave e profissional.</p>
+                    </div>
+                    <div class="dica-item">
+                        <h3>04. Fixação Adequada</h3>
+                        <p>Use pó translúcido e fixador para maquiagem duradoura ao longo do dia.</p>
+                    </div>
+                    <div class="dica-item">
+                        <h3>05. Conforto e Segurança</h3>
+                        <p>Use produtos de qualidade e faça testes de alergia antes de aplicar.</p>
+                    </div>
+                    <div class="dica-item">
+                        <h3>06. Prática Constante</h3>
+                        <p>A perfeição vem com a prática. Experimente novos looks e técnicas!</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO GALERIA -->
+        <section id="galeria" class="section galeria-section">
+            <div class="container">
+                <h2>Galeria de Inspiração</h2>
+                <div class="galeria-grid">
+                    <div class="galeria-item" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                        <div class="galeria-overlay">
+                            <p>Look Rosa Nude</p>
+                        </div>
+                    </div>
+                    <div class="galeria-item" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                        <div class="galeria-overlay">
+                            <p>Make Blue Shimmer</p>
+                        </div>
+                    </div>
+                    <div class="galeria-item" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);">
+                        <div class="galeria-overlay">
+                            <p>Esfumado Verde</p>
+                        </div>
+                    </div>
+                    <div class="galeria-item" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+                        <div class="galeria-overlay">
+                            <p>Degradê Quente</p>
+                        </div>
+                    </div>
+                    <div class="galeria-item" style="background: linear-gradient(135deg, #30cfd0 0%, #330867 100%);">
+                        <div class="galeria-overlay">
+                            <p>Roxo Místico</p>
+                        </div>
+                    </div>
+                    <div class="galeria-item" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);">
+                        <div class="galeria-overlay">
+                            <p>Pastel Delicado</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO CONTATO -->
+        <section id="contato" class="section contato-section">
+            <div class="container">
+                <h2>Entre em Contato</h2>
+                <div class="contato-content">
+                    <form class="contato-form">
+                        <div class="form-group">
+                            <label for="nome">Nome</label>
+                            <input type="text" id="nome" name="nome" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="assunto">Assunto</label>
+                            <input type="text" id="assunto" name="assunto" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="mensagem">Mensagem</label>
+                            <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">Enviar Mensagem</button>
+                    </form>
+                    <div class="contato-info">
+                        <div class="info-item">
+                            <h4>📧 Email</h4>
+                            <p>contato@isabelymake.com</p>
+                        </div>
+                        <div class="info-item">
+                            <h4>📱 Redes Sociais</h4>
+                            <p>@isabelymake</p>
+                        </div>
+                        <div class="info-item">
+                            <h4>🌐 Website</h4>
+                            <p>www.isabelymake.com</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 IsabelyMake. Todos os direitos reservados. Feito com 💄 por Isabely Fabricio</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
